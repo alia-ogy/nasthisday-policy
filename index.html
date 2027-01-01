@@ -12,20 +12,22 @@
   ul { padding-left: 22px; }
   li { margin: 6px 0; }
   .en { border-top: 1px solid #e5e6eb; margin-top: 48px; padding-top: 24px; color: #333; }
+  a { color: #1a73e8; }
 </style>
 </head>
 <body>
 
 <h1>隐私政策 — NAS 那年今日</h1>
-<p class="meta">开发者：欧国煜　|　联系邮箱：ogymars@126.com　|　版本：1.0.0.0014　|　更新日期：2026-12-29</p>
+<p class="meta">开发者：欧国煜　|　联系邮箱：ogymars@126.com　|　版本：1.0.0.0016　|　更新日期：2027-01-01</p>
 
 <h2>一、应用简介</h2>
 <p>「NAS 那年今日」是部署在用户自有 NAS 上的本地 Docker 应用，用于回看历史上同一天拍摄的媒体（照片、视频、GIF）。应用在用户的 NAS 设备本地运行，不要求注册账号，不设置网页访问密码。</p>
 
 <h2>二、我们访问与处理的数据</h2>
 <ul>
-  <li>应用仅读取用户在安装时主动授权挂载的媒体目录（照片、视频、GIF），用于扫描媒体文件、读取 EXIF 拍摄时间、建立本地索引并生成缩略图。</li>
+  <li>应用仅读取用户在安装时主动授权挂载的媒体目录（照片、视频、GIF），用于扫描媒体文件、读取拍摄时间、建立本地索引并生成缩略图。</li>
   <li>索引数据库、缩略图、配置记忆（记录存放位置与设置偏好）与应用运行状态均保存在应用安装目录之外的外置持久目录中。</li>
+  <li>隐私政策同意记录保存在外置持久目录中，与索引库、缩略图、配置记忆一并留存；首次进入应用征求一次同意后，后续打开不再重复弹窗。仅在您删除配置记忆或彻底清除本地数据时一并移除。</li>
   <li>应用不读取授权目录以外的其他文件，不进行目录穿越；对未授权路径的访问会被拒绝。</li>
 </ul>
 
@@ -39,26 +41,27 @@
 <h2>四、数据存储与清除</h2>
 <ul>
   <li>所有本地数据保存在用户 NAS 上、位于应用安装目录之外的外置持久目录内，由用户自行掌控。</li>
-  <li>索引数据库、缩略图与配置记忆默认在卸载应用后保留；下次重装可直接复用已有索引与缩略图，无需重新扫描。如需在卸载前彻底清除，可在应用设置页清除索引与缩略图、删除配置记忆。原始媒体始终保留在用户授权的原始目录中，应用不会移动或删除原始文件。</li>
+  <li>索引数据库、缩略图、配置记忆与隐私同意记录默认在卸载应用后保留；下次重装可直接复用已有索引与缩略图，且不再重复征求同意。如需在卸载前彻底清除，可在应用设置页清除索引与缩略图、删除配置记忆（同意记录随配置记忆一并移除）。原始媒体始终保留在用户授权的原始目录中，应用不会移动或删除原始文件。</li>
 </ul>
 
 <h2>五、第三方开源组件</h2>
-<p>应用镜像内置 Python、Flask、Pillow、ExifRead、watchdog、imageio-ffmpeg 等开源组件，均按各自宽松型开源许可（PSF-2.0、BSD-3-Clause、BSD-2-Clause、MIT-CMU、Apache-2.0）提供；许可与上游仓库链接以应用随附的开源许可声明（SBOM）为准。自研应用源代码不公开。</p>
+<p>应用镜像内置 Python、Flask、Pillow、ExifRead、watchdog、imageio-ffmpeg 等开源组件，均按各自宽松型开源许可提供；许可与上游仓库链接以应用随附的开源许可声明（SBOM）为准。自研应用源代码不公开。</p>
 
 <h2>六、联系我们</h2>
-<p>如对本隐私政策或数据处理有疑问，可通过邮箱 ogymars@126.com 联系开发者。</p>
+<p>如对本隐私政策或数据处理有疑问，可通过邮箱 <a href="mailto:ogymars@126.com">ogymars@126.com</a> 联系开发者。公网版本：<a href="https://alia-ogy.github.io/nasthisday-policy/">https://alia-ogy.github.io/nasthisday-policy/</a>。</p>
 
 <div class="en">
 <h1>Privacy Policy — NAS This Day</h1>
-<p class="meta">Developer: Ouyu Ou (欧国煜)　|　Contact: ogymars@126.com　|　Version: 1.0.0.0014　|　Last updated: 2026-12-29</p>
+<p class="meta">Developer: 欧国煜　|　Contact: ogymars@126.com　|　Version: 1.0.0.0016　|　Last updated: 2027-01-01</p>
 
 <h2>1. About the App</h2>
 <p>“NAS This Day” is a local Docker application running on the user’s own NAS, used to review photos, videos and GIFs captured on the same day in past years. It runs locally on the user’s NAS, requires no account registration, and has no web access password.</p>
 
 <h2>2. Data We Access and Process</h2>
 <ul>
-  <li>The app only reads the media folders (photos, videos, GIFs) the user explicitly grants during installation, to scan media files, read EXIF capture time, build a local index, and generate thumbnails.</li>
+  <li>The app only reads the media folders (photos, videos, GIFs) the user explicitly grants during installation, to scan media files, read capture time, build a local index, and generate thumbnails.</li>
   <li>The index database, thumbnails, config memory (recording storage locations and preferences), and runtime state are stored in an external persistent directory outside the app’s install directory.</li>
+  <li>The privacy consent record is kept in the external persistent directory together with the index database, thumbnails and config memory. Consent is asked once on first launch and is not shown again on later opens. It is removed only when you delete the config memory or wipe local data.</li>
   <li>The app does not access files outside the authorized folders; unauthorized paths are rejected and directory traversal is prevented.</li>
 </ul>
 
@@ -72,14 +75,14 @@
 <h2>4. Data Storage and Removal</h2>
 <ul>
   <li>All local data stays in an external persistent directory outside the app’s install directory on the user’s NAS, under the user’s control.</li>
-  <li>The index database, thumbnails, and config memory are retained by default after uninstalling the app; reinstalling reuses the existing index and thumbnails without rescan. To wipe everything before uninstalling, the user can clear the index and thumbnails and delete the config memory from the app settings. Original media remain in their authorized source folders; the app never moves or deletes originals.</li>
+  <li>The index database, thumbnails, config memory and privacy consent record are retained by default after uninstalling the app; reinstalling reuses the existing index and thumbnails without rescanning and does not ask for consent again. To wipe everything before uninstalling, clear the index and thumbnails and delete the config memory from the app settings (the consent record is removed with the config memory). Original media remain in their authorized source folders; the app never moves or deletes originals.</li>
 </ul>
 
 <h2>5. Third-Party Open Source Components</h2>
-<p>The image bundles Python, Flask, Pillow, ExifRead, watchdog, and imageio-ffmpeg under their permissive licenses (PSF-2.0, BSD-3-Clause, BSD-2-Clause, MIT-CMU, Apache-2.0). License and upstream repository links are listed in the accompanying open-source notice (SBOM). The proprietary application source code is not published.</p>
+<p>The image bundles Python, Flask, Pillow, ExifRead, watchdog, and imageio-ffmpeg under their permissive licenses. License and upstream repository links are listed in the accompanying open-source notice (SBOM). The proprietary application source code is not published.</p>
 
 <h2>6. Contact</h2>
-<p>For questions about this policy or data handling, contact the developer at ogymars@126.com.</p>
+<p>For questions about this policy or data handling, contact the developer at <a href="mailto:ogymars@126.com">ogymars@126.com</a>. Public version: <a href="https://alia-ogy.github.io/nasthisday-policy/">https://alia-ogy.github.io/nasthisday-policy/</a>.</p>
 </div>
 
 </body>
